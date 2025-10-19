@@ -12,7 +12,7 @@ PlayerSettings:
   targetDevice: 2
   useOnDemandResources: 0
   accelerometerFrequency: 60
-  companyName: DefaultCompany
+  companyName: SuperCorp
   productName: Unity_Essentials
   defaultCursor: {fileID: 0}
   cursorHotspot: {x: 0, y: 0}
@@ -298,7 +298,7 @@ PlayerSettings:
   - m_BuildTarget: 
     m_Icons:
     - serializedVersion: 2
-      m_Icon: {fileID: 0}
+      m_Icon: {fileID: 2800000, guid: d2fabd16b3f904523bf73de8011abf56, type: 3}
       m_Width: 128
       m_Height: 128
       m_Kind: 0
@@ -536,7 +536,10 @@ PlayerSettings:
       m_Height: 1024
       m_Kind: 0
       m_SubKind: 
-  m_BuildTargetBatching: []
+  m_BuildTargetBatching:
+  - m_BuildTarget: WebGL
+    m_StaticBatching: 0
+    m_DynamicBatching: 0
   m_BuildTargetShaderSettings: []
   m_BuildTargetGraphicsJobs: []
   m_BuildTargetGraphicsJobMode: []
@@ -875,8 +878,8 @@ PlayerSettings:
   editorAssembliesCompatibilityLevel: 1
   m_RenderingPath: 1
   m_MobileRenderingPath: 1
-  metroPackageName: Unity_Essentials
-  metroPackageVersion: 
+  metroPackageName: UnityEssentials
+  metroPackageVersion: 1.0.0.0
   metroCertificatePath: 
   metroCertificatePassword: 
   metroCertificateSubject: 
@@ -884,7 +887,7 @@ PlayerSettings:
   metroCertificateNotAfter: 0000000000000000
   metroApplicationDescription: Unity_Essentials
   wsaImages: {}
-  metroTileShortName: 
+  metroTileShortName: Unity_Essentials
   metroTileShowName: 0
   metroMediumTileShowName: 0
   metroLargeTileShowName: 0
